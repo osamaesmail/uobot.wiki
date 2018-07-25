@@ -1,0 +1,5 @@
+* Send Message
+* Send Quick Replies
+* Send Templates
+* Send Attachment
+* Profile Settings
