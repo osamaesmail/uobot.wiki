@@ -10,11 +10,12 @@ You can test our [demo](http://m.me/uobot123) at facebook to see the types of me
 
 * Require the plugin using composer
 
-## Get Started
-
 ```
 composer require uo/uobot:dev-master
 ```
+
+## Get Started
+
 * Setup and verify webhook
 
 ```
