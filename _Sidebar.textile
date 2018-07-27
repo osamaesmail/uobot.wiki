@@ -1,4 +1,8 @@
-"Home":home
-* Templates
- * "Generic Template":Send-generic-template
+"Get Started":home
+"UOBot functions":UOBot-Functions
+"Send Generic Template":Send-generic-template
+"Send List Template":Send-List-template
+"Send OpenGraph Template":Send-OpenGraph-template
+"Send Receipt Template":Send-Receipt-template
+"Send Attachments":Send-Attcahments-template
 
