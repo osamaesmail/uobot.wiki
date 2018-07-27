@@ -3,6 +3,7 @@
 "Send Quick Replies":Send-Quick-Replies
 "Send Generic Template":Send-generic-template
 "Send List Template":Send-List-template
+"Send Button Template":Send-Button-template
 "Send OpenGraph Template":Send-OpenGraph-template
 "Send Receipt Template":Send-Receipt-template
 "Send Attachments":Send-Attcahments-template
