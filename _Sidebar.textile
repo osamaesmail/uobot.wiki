@@ -8,5 +8,5 @@
 "Button Types":Button-Types
 "Set Get Started Button":Set-Get-Started-Button
 "Set Get Greeting Text":Set-Greeting-Text
-"Set Get Persistent Menu":Set-PersistentMenu
+"Set Get Persistent Menu":Set-Persistent-Menu
 
