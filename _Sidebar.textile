@@ -1,4 +1,4 @@
 "Home":home
 * Templates
-* * "Generic Template":Send-generic-template
+ * "Generic Template":Send-generic-template
 
