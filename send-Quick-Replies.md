@@ -11,7 +11,7 @@ Quick replies provide a way to present a set of up to 11 buttons in-conversation
 ## Create myQuickReplies Class
 
 
-```
+```php
 <?php
 
 use UO\UOBot\QuickReplies\LocationQuickReply;
@@ -50,7 +50,7 @@ class myQuickReplies extends Message
 
 ## Send myQuickReplies
 
-```
+```php
 UOBot::onMessage('hi',function ($uoBot){
     $uoBot->typing_on()->send(myQuickReplies::create());
 });
