@@ -2,7 +2,14 @@
 
 uobot is a library for php to develop messenger chatbot using oop, and send all types of templates, attachments and quickreplies, and setup page profile (greeting text, getstarted button, persistent menu), and listen to many types of messages.
 
-## [Our demo](http://m.me/uobot123) 
+
+![UOBot Image 1](https://messenger.fb.com/wp-content/uploads/2018/02/gieofglobe_tableau.png?w=516&h=474,%20https://messenger.fb.com/wp-content/uploads/2018/02/gieofglobe_tableau.png?w=1032&h=948%202x)
+
+
+![UOBot Image 1](https://messenger.fb.com/wp-content/uploads/2018/01/3_enabletransactions11.png?w=510&h=662,%20https://messenger.fb.com/wp-content/uploads/2018/01/3_enabletransactions11.png?w=1020&h=1324%202x)
+
+
+## [Our demo](http://m.me/uobot123)
 
 You can test our [demo](http://m.me/uobot123) at facebook to see the types of messeges and how it will be like.
 
@@ -38,27 +45,22 @@ UOBot::onMessage('hi',function ($uoBot){
 });
 ```
 
-## Usage
+## Table of Contents
+* [Get Started](home)
+* [UOBot functions](UOBot-Functions)
+* [Send Quick Replies](Send-Quick-Replies)
+* [Send Generic Template](Send-generic-template)
+* [Send List Template](Send-List-template)
+* [Send Button Template](Send-Button-template)
+* [Send OpenGraph Template](Send-OpenGraph-template)
+* [Send Receipt Template](Send-Receipt-template)
+* [Send Attachments](Send-Attcahments-template)
+* [Button Types](Button-Types)
+* [Set Get Started Button](Set-Get-Started-Button)
+* [Set Get Greeting Text](Set-Greeting-Text)
+* [Set Get Persistent Menu](Set-Persistent-Menu)
 
-* send test message
-* send quickreplies
-* send generic template
-* send list template
-* send button template
-* send opengraph template
-* send audio attachment
-* send image attachment
-* send video attachment
-* send file attachment
-* set greeting text
-* set get started button
-* set persistent menu
-* listen to normal message
-* listen to postback message
-* listen to quickreply message
-* create your own listener
-* send a message to a specific user
-* send all types of buttons (postback, url, call, etc).
+
 
 
 
