@@ -1,5 +1,6 @@
 "Get Started":home
 "UOBot functions":UOBot-Functions
+"Send Quick Replies":Send-Quick-Replies
 "Send Generic Template":Send-generic-template
 "Send List Template":Send-List-template
 "Send OpenGraph Template":Send-OpenGraph-template
