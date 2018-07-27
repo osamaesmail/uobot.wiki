@@ -1,6 +1,6 @@
 ## What is UOBot?
 
-uobot is a plugin for php to develop messenger chatbot using oop, and send all types of templates, attachments and quickreplies, and setup page profile (greeting text, getstarted button, persistent menu), and listen to many types of messages.
+uobot is a library for php to develop messenger chatbot using oop, and send all types of templates, attachments and quickreplies, and setup page profile (greeting text, getstarted button, persistent menu), and listen to many types of messages.
 
 ## [Our demo](http://m.me/uobot123) 
 
