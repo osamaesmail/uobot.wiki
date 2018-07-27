@@ -46,7 +46,7 @@ UOBot::onMessage('hi',function ($uoBot){
 ```
 
 ## Table of Contents
-* [Get Started](home)
+* [Get Started](Get-Started)
 * [UOBot functions](UOBot-Functions)
 * [Send Quick Replies](Send-Quick-Replies)
 * [Send Generic Template](Send-generic-template)
