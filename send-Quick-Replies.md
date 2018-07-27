@@ -5,6 +5,9 @@ Quick replies provide a way to present a set of up to 11 buttons in-conversation
 ![Quick Replies](https://scontent-cai1-1.xx.fbcdn.net/v/t39.2365-6/14175277_1582251242076612_248078259_n.png?_nc_cat=0&oh=9788b0cdec80d584c1a7cf68566d5821&oe=5BCD01D6)
 
 
+***
+
+
 ## Create myQuickReplies Class
 
 
@@ -40,6 +43,9 @@ class myQuickReplies extends Message
     }
 }
 `
+
+
+***
 
 
 ## Send myQuickReplies
