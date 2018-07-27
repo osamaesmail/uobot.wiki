@@ -15,7 +15,7 @@ you can use one of this to access user name
 ```php
 Profile::greeting([
     Greeting::create()->set_text('Welcome {{user_full_name}}'),
-    Greeting::create()->set_text('Welcome {{user_full_name}}')->set_locale('ar_AR'),
+    Greeting::create()->set_text('Welcome {{user_first_name}}')->set_locale('ar_AR'),
 ]);
 ```
 
