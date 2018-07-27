@@ -6,7 +6,7 @@
 "Send Receipt Template":Send-Receipt-template
 "Send Attachments":Send-Attcahments-template
 "Button Types":Button-Types
-"Set Get Started Button":Set-GetStarted-Button
-"Set Get Greeting Text":Set-Greeting-Text-Button
-"Set Get Persistent Menu":Set-PersistentMenu-Button
+"Set Get Started Button":Set-Get-Started-Button
+"Set Get Greeting Text":Set-Greeting-Text
+"Set Get Persistent Menu":Set-PersistentMenu
 
