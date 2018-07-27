@@ -1,3 +1,4 @@
 "Home":home
-"Templates":"Generic Template":Send-generic-template
+* Templates
+* * "Generic Template":Send-generic-template
 
