@@ -1,5 +1,3 @@
-* Send Message
-* Send Quick Replies
-* Send Templates
-* Send Attachment
-* Profile Settings
+"Home":home
+Templates
+Generic Template:Send-generic-template
